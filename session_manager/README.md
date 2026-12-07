@@ -48,5 +48,14 @@ mkdir /tmp/ssm
 cd /tmp/ssm
 wget https://s3.amazonaws.com/ec2-downloads-windows/SSMAgent/latest/debian_amd64/amazon-ssm-agent.deb
 sudo dpkg -i amazon-ssm-agent.deb
-sudo systemctl start amazon-ssm-agent
+sudo snap services amazon-ssm-agent
+sudo systemctl status snap.amazon-ssm-agent.amazon-ssm-agent.service
+
+sudo snap start amazon-ssm-agent
+sudo snap restart amazon-ssm-agent
+sudo snap services amazon-ssm-agent
 ```
+
+
+<img width="3312" height="662" alt="image" src="https://github.com/user-attachments/assets/91830339-ad4a-4071-b3a3-ffe31de10827" />
+
